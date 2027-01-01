@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>ミネルヴァ・アートオフィス｜八王子の小さな出版・アーカイブ工房</title>
+<meta name="description" content="東京都八王子市のミネルヴァ・アートオフィス総合玄関。依田純『油彩画集』とホカクさん著『西八野良猫奇譚』の電子書籍出版、看板フクロウのネルが案内する個人アーカイブ「ネルペディア」、アマチュア芸術家の個展開催支援への入口です。">
+<link rel="canonical" href="https://minervaartoffice-star.github.io/">
+<meta property="og:title" content="ミネルヴァ・アートオフィス｜八王子の小さな出版・アーカイブ工房">
+<meta property="og:description" content="八王子市の片隅で、電子書籍を少しずつ世に出しています。看板フクロウのネルがご案内する『ネルペディア』も、じっくり育てているところです。">
+<meta property="og:url" content="https://minervaartoffice-star.github.io/">
+<meta property="og:type" content="website">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #f7f4ec;
+    color: #26313a;
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic", "Noto Sans JP", sans-serif;
+    line-height: 1.9;
+    padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  }
+  a { color: #1c6a94; }
+  a:hover, a:focus-visible { color: #144e6d; }
+
+  header.site {
+    background: #1c6a94;
+    color: #fff;
+    text-align: center;
+    padding: 3.2rem 1.25rem 2.6rem;
+  }
+  header.site .diamond {
+    width: 26px; height: 26px;
+    margin: 0 auto 1.4rem;
+    border: 2px solid rgba(255,255,255,.85);
+    transform: rotate(45deg);
+    position: relative;
+  }
+  header.site .diamond::after {
+    content: "";
+    position: absolute; inset: 6px;
+    background: rgba(255,255,255,.85);
+  }
+  header.site h1 {
+    margin: 0;
+    font-size: clamp(1.7rem, 6vw, 2.5rem);
+    letter-spacing: .12em;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+  header.site .en {
+    margin: .55rem 0 0;
+    font-size: .82rem;
+    letter-spacing: .42em;
+    text-indent: .42em;
+    color: #cfe6f2;
+  }
+  header.site .creed {
+    margin: 1.6rem auto 0;
+    max-width: 34em;
+    font-size: clamp(.98rem, 3.6vw, 1.12rem);
+    line-height: 1.8;
+  }
+
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2.4rem 1.25rem 1rem;
+  }
+  section.welcome { text-align: center; padding: .4rem 0 1.6rem; }
+  section.welcome h2 {
+    margin: 0 0 1rem;
+    color: #1c6a94;
+    font-size: clamp(1.3rem, 5vw, 1.7rem);
+    letter-spacing: .06em;
+  }
+  section.welcome p { margin: .35rem 0; font-size: 1.02rem; }
+
+  section.card {
+    background: #fffdf8;
+    border: 1px solid #e3ddcf;
+    border-radius: 14px;
+    padding: 1.7rem 1.6rem 1.5rem;
+    margin: 0 0 1.4rem;
+    box-shadow: 0 2px 10px rgba(38,49,58,.05);
+  }
+  section.card h2 {
+    margin: 0 0 1rem;
+    color: #1c6a94;
+    font-size: 1.28rem;
+    letter-spacing: .04em;
+    line-height: 1.5;
+  }
+  section.card h3 {
+    margin: 1.4rem 0 .4rem;
+    font-size: 1.08rem;
+    line-height: 1.6;
+  }
+  section.card h3:first-of-type { margin-top: .2rem; }
+  section.card p { margin: .5rem 0; }
+
+  ul.links { list-style: none; margin: .8rem 0 0; padding: 0; }
+  ul.links li { margin: 0 0 .55rem; }
+  ul.links a {
+    display: block;
+    padding: .72rem 1rem;
+    min-height: 44px;
+    background: #eef5f9;
+    border: 1px solid #cfdfeb;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.6;
+  }
+  ul.links a:hover, ul.links a:focus-visible { background: #dcecf5; }
+  ul.links .desc {
+    display: block;
+    font-weight: 400;
+    font-size: .9rem;
+    color: #4c5a64;
+    margin-top: .15rem;
+  }
+
+  p.note {
+    max-width: 760px;
+    margin: 1.8rem auto 0;
+    padding: 0 1.25rem;
+    font-size: .92rem;
+    color: #4c5a64;
+    text-align: center;
+  }
+  footer.site {
+    margin-top: 2.2rem;
+    background: #1c6a94;
+    color: #fff;
+    text-align: center;
+    padding: 1.6rem 1.25rem calc(1.6rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+    line-height: 1.8;
+  }
+  footer.site p { margin: 0; }
+  footer.site .en { color: #cfe6f2; font-size: .85rem; letter-spacing: .18em; }
+
+  @media (max-width: 560px) {
+    section.card { padding: 1.4rem 1.1rem 1.2rem; }
+    main { padding-top: 1.8rem; }
+    header.site { padding: 2.4rem 1rem 2.1rem; }
+    header.site h1 { font-size: 1.55rem; letter-spacing: .03em; }
+    header.site .en { letter-spacing: .3em; text-indent: .3em; }
+    section.welcome h2 { font-size: 1.32rem; letter-spacing: .02em; }
+    section.card h2 { font-size: 1.18rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="diamond" aria-hidden="true"></div>
+  <h1>ミネルヴァ・アートオフィス</h1>
+  <p class="en">MINERVA ART OFFICE</p>
+  <p class="creed">使命を果たす循環に乗せてこそ『モノづくり』。</p>
+</header>
+
+<main>
+
+  <section class="welcome">
+    <h2>ミネルヴァ・アートオフィスへようこそ</h2>
+    <p>八王子市の片隅で、電子書籍を少しずつ世に出しています。</p>
+    <p>看板フクロウのネルがご案内する『ネルペディア』も、じっくり育てているところです。🦉</p>
+  </section>
+
+  <section class="card" aria-labelledby="official">
+    <h2 id="official">◆ 公式ホームページ（案内窓口）</h2>
+    <p>事業案内や所在地・連絡先などの公式情報は、Googleサイトの公式ホームページにまとめています。</p>
+    <ul class="links">
+      <li><a href="https://sites.google.com/view/minervaartoffice/">公式ホームページ<span class="desc">事業案内、所在地・連絡先などの公式情報</span></a></li>
+      <li><a href="https://sites.google.com/view/minervaartoffice/project-page">Project page<span class="desc">取り組みの紹介</span></a></li>
+      <li><a href="https://sites.google.com/view/minervaartoffice/jun-yoda">Jun Yoda<span class="desc">洋画家・依田純と油彩画集</span></a></li>
+      <li><a href="https://sites.google.com/view/minervaartoffice/nelpedia">Nelpedia<span class="desc">ネルペディアの案内</span></a></li>
+      <li><a href="https://sites.google.com/view/minervaartoffice/hokaku-san">Hokaku-san<span class="desc">ホカクさんと『西八野良猫奇譚』</span></a></li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="publishing">
+    <h2 id="publishing">◆ 電子書籍出版</h2>
+
+    <h3>依田 純 油彩画集</h3>
+    <p>2026年1月、アマチュア芸術家の画集刊行開始。</p>
+    <ul class="links">
+      <li><a href="https://sites.google.com/view/minervaartoffice/jun-yoda">Jun Yoda ページで詳しく見る<span class="desc">洋画家・依田純と油彩画集の案内</span></a></li>
+    </ul>
+
+    <h3>『西八野良猫奇譚』（ホカクさん著）</h3>
+    <p>2024年7月リリース。八王子市・JR西八王子駅周辺地域（通称「西八」）の現場から、野良猫への餌やりと責任、捕獲・不妊去勢手術（TNR）を考える全14章のエッセイ集。八王子市の助成制度で26頭を手術した著者が綴る。電子版は無料。紙の本は国立国会図書館と八王子市図書館に所蔵。</p>
+    <ul class="links">
+      <li><a href="https://minervaartoffice-star.github.io/hokaku-san/">『西八野良猫奇譚』紹介ページ</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/hokaku-san/chapters.html">全章紹介</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/hokaku-san/nekogo.html">第十二章「猫語と猫マナー」全文</a></li>
+      <li><a href="https://dl.ndl.go.jp/pid/14456705">国立国会図書館デジタルコレクション</a></li>
+      <li><a href="https://books.rakuten.co.jp/rk/d1e6c290496d3c04a543913ad89b9572/">楽天Kobo</a></li>
+      <li><a href="https://r.voyager.co.jp/epm/e1_363357_07072024000301/">ボイジャー</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/hokaku-san/yomikaePR.html">姉妹本『AIよみかえ奇譚』特設ページ</a></li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="nelpedia">
+    <h2 id="nelpedia">◆ ネルペディア（個人アーカイブ）</h2>
+    <p>無名のまま埋もれさせたくない人たちの記録をそっと残しておく場所。看板フクロウ「ネル」がご案内します。洋画家・依田純と、師の吉田公・久保田九一、働きながら精一杯にぎやかに活動した美術グループ「来巣会」の記録を中心とした、ご家族運営の非公式アーカイブです。</p>
+    <ul class="links">
+      <li><a href="https://minervaartoffice-star.github.io/nelpedia/">ネルペディア トップ</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/nelpedia/yoda-jun.html">依田 純</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/nelpedia/yoshida-tadashi.html">吉田 公</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/nelpedia/kubota-kyuichi.html">久保田 九一</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/nelpedia/raiso-kai.html">来巣会</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/nelpedia/kunikou-ob.html">国立高校OB美術展</a></li>
+      <li><a href="https://minervaartoffice-star.github.io/nelpedia/toshiba-bijutsubu.html">東芝府中工場美術部</a></li>
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="exhibition">
+    <h2 id="exhibition">◆ アマチュア芸術家の個展開催</h2>
+    <p>家の中で眠っている描き溜めた絵画や書を、市内の展示室で一挙公開。テーマやタイトルの提案、作品搬入展示と搬出、キャプションボード、チラシやポスター、カタログ製作までお手伝いします。</p>
+    <ul class="links">
+      <li><a href="https://sites.google.com/view/minervaartoffice/project-page">Project page で詳しく見る<span class="desc">取り組みの紹介</span></a></li>
+    </ul>
+  </section>
+
+</main>
+
+<p class="note">このページは、ミネルヴァ・アートオフィスの活動全体への入口として、検索エンジンや検索AIにも内容が伝わるようテキスト中心に作った総合玄関です。公式情報はGoogleサイトの公式ホームページをご覧ください。最終更新：2027年1月1日</p>
+
+<footer class="site">
+  <p>ミネルヴァ・アートオフィス（Minerva Art Office）／ 東京都八王子市</p>
+</footer>
+
+</body>
+</html>
