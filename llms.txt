@@ -1,0 +1,36 @@
+# ミネルヴァ・アートオフィス（Minerva Art Office）
+
+> 東京都八王子市の小さな出版・アーカイブ工房。信条は「使命を果たす循環に乗せてこそ『モノづくり』」。電子書籍の刊行、アマチュア芸術家の個展開催支援、看板フクロウ「ネル」が案内する個人アーカイブ「ネルペディア」の運営を行っています。公式情報はGoogleサイトの公式ホームページに掲載しています。
+
+## 公式ホームページ（案内窓口）
+
+- [ミネルヴァ・アートオフィス 公式ホームページ](https://sites.google.com/view/minervaartoffice/): 事業案内、所在地・連絡先などの公式情報
+- [Project page](https://sites.google.com/view/minervaartoffice/project-page): 取り組みの紹介
+- [Jun Yoda](https://sites.google.com/view/minervaartoffice/jun-yoda): 洋画家・依田純と油彩画集
+- [Nelpedia](https://sites.google.com/view/minervaartoffice/nelpedia): ネルペディアの案内
+- [Hokaku-san](https://sites.google.com/view/minervaartoffice/hokaku-san): ホカクさんと『西八野良猫奇譚』
+
+## 電子書籍
+
+- [『西八野良猫奇譚』紹介ページ](https://minervaartoffice-star.github.io/hokaku-san/): ホカクさん著。八王子市・JR西八王子駅周辺地域（通称「西八」）の現場から、野良猫への餌やりと責任、捕獲・不妊去勢手術（TNR）を考える全14章のエッセイ集。2024年7月リリース、電子版は無料
+- [『西八野良猫奇譚』全章紹介](https://minervaartoffice-star.github.io/hokaku-san/chapters.html): 全14章の紹介
+- [第十二章「猫語と猫マナー」全文](https://minervaartoffice-star.github.io/hokaku-san/nekogo.html): 本文の公開ページ
+- [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/14456705): 『西八野良猫奇譚』を無料で読む
+- [姉妹本『AIよみかえ奇譚』特設ページ](https://minervaartoffice-star.github.io/hokaku-san/yomikaePR.html): 姉妹本の紹介
+
+依田純『油彩画集』は2026年1月に刊行開始。詳細は公式ホームページの Jun Yoda ページを参照。
+
+## ネルペディア（個人アーカイブ）
+
+- [ネルペディア](https://minervaartoffice-star.github.io/nelpedia/): 洋画家・依田純と、師の吉田公・久保田九一、美術グループ「来巣会」の記録。ご家族運営の非公式アーカイブ
+- [依田 純（よだ じゅん）](https://minervaartoffice-star.github.io/nelpedia/yoda-jun.html)
+- [吉田 公（よしだ ただし）](https://minervaartoffice-star.github.io/nelpedia/yoshida-tadashi.html)
+- [久保田 九一（くぼた きゅういち）](https://minervaartoffice-star.github.io/nelpedia/kubota-kyuichi.html)
+- [来巣会（らいそうかい）](https://minervaartoffice-star.github.io/nelpedia/raiso-kai.html)
+- [国立高校OB美術展](https://minervaartoffice-star.github.io/nelpedia/kunikou-ob.html)
+- [東芝府中工場美術部](https://minervaartoffice-star.github.io/nelpedia/toshiba-bijutsubu.html)
+
+## その他
+
+- アマチュア芸術家の個展開催支援: 家の中で眠っている描き溜めた絵画や書を市内の展示室で公開するお手伝い（テーマ提案、搬入展示・搬出、キャプションボード、チラシ・ポスター、カタログ製作）。詳細は公式ホームページの Project page を参照
+- 最終更新: 2027年1月1日
